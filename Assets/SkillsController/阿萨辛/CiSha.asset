@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 782de2cf68b9a284eade1beb1e9ac4fa, type: 3}
+  m_Name: CiSha
+  m_EditorClassIdentifier: 
+  skillName: "\u523A\u6740"
+  description: "\u81EA\u8EAB\u8FDB\u884C\u653B\u51FB\u524D\uFF0C\u82E5\u81EA\u8EAB\u62E5\u6709\u3010\u523A\u6740\u3011\u5370\u8BB0\uFF0C\u5219\u6D88\u80171\u5C42\u3010\u523A\u6740\u3011\u5370\u8BB0\u5E76\u56DE\u590D\u81EA\u8EAB1\u70B9\u4F53\u529B\uFF0C\u4F7F\u5F97\u81EA\u8EAB\u672C\u8F6E\u7269\u7406\u653B\u51FB\u589E\u52A01\u70B9\u3002"
+  skillIcon: {fileID: 0}
+  specialActionButtonImageName: 
+  healOnProc: 1
+  attackBuffOnProc: 1
+  buffDuration: 1
+  stacksToGainOnDodge: 1

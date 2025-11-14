@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ef5ddbd66ec09345a2b3d02d9158d32, type: 3}
+  m_Name: GuWu
+  m_EditorClassIdentifier: 
+  skillName: "\u5B64\u821E"
+  description: "\u5F53\u6211\u65B9\u4EC5\u6709\u81EA\u5DF1\u5B58\u6D3B\u65F6\uFF0C\u4E8E\u8BE5\u8F6E\u6B21\u5F00\u59CB\uFF0C\u6BCF\u4E00\u8F6E\u540C\u65F6\u662F\u5947\u6570\u8F6E\u6B21\u548C\u5076\u6570\u8F6E\u6B21\u4E14\u81EA\u8EAB\u653B\u51FB\u9020\u6210\u7684\u4F24\u5BB3\u7C7B\u578B\u53D8\u4E3A\u771F\u5B9E\u4F24\u5BB3\u3002"
+  skillIcon: {fileID: 0}
+  specialActionButtonImageName: 

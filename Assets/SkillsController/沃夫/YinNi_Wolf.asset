@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ad81d97bca38ea4baab2a94f8c06be7, type: 3}
+  m_Name: YinNi_Wolf
+  m_EditorClassIdentifier: 
+  skillName: "\u9690\u533F"
+  description: "\u5F53\u81EA\u8EAB\u6210\u4E3A\u5176\u4ED6\u89D2\u8272\u653B\u51FB\u7684\u76EE\u6807\u65F6\uFF0C\u81EA\u8EAB\u53EF\u4EE5\u9009\u62E9\u662F\u5426\u8FDB\u884C\u3010\u95EA\u907F\u3011\uFF1B\u5982\u679C\u4E0D\u8FDB\u884C\u3010\u95EA\u907F\u3011\uFF0C\u5219\u53D7\u5230\u7684\u975E\u771F\u5B9E\u4F24\u5BB3\u51CF\u5C111\u70B9\uFF1B\u5982\u679C\u8FDB\u884C\u3010\u95EA\u907F\u3011\uFF0C\u5219\u81EA\u8EAB\u989D\u5916\u548C\u653B\u51FB\u5BF9\u8C61\u8FDB\u884C\u4E00\u8F6E\u731C\u62F3\uFF08\u4E0D\u8BA1\u5E73\u5C40\uFF09\uFF1A\u82E5\u81EA\u8EAB\u8D62\uFF0C\u5219\u8BE5\u653B\u51FB\u6CA1\u6709\u547D\u4E2D\u81EA\u5DF1\uFF1B\u82E5\u81EA\u8EAB\u8F93\uFF0C\u5219\u53D7\u5230\u8BE5\u653B\u51FB100%\u7684\u4F24\u5BB3"
+  skillIcon: {fileID: 0}
+  damageReduction: 1

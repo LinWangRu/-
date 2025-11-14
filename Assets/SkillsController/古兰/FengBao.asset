@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93754ea7b1679aa41b3e10213842a045, type: 3}
+  m_Name: FengBao
+  m_EditorClassIdentifier: 
+  skillName: "\u98CE\u66B4"
+  description: "\u6BCF\u6B21\u6E38\u620F\u5F00\u59CB\u65F6\uFF0C\u81EA\u8EAB\u83B7\u5F972\u5C42\u3010\u98CE\u66B4\u3011\uFF1B\u573A\u4E0A\u5176\u4ED6\u89D2\u8272\u6B7B\u4EA1\u65F6\uFF0C\u81EA\u8EAB\u83B7\u5F971\u5C42\u3010\u98CE\u66B4\u3011\u3002\r\n\u5F53\u573A\u4E0A\u89D2\u8272\u9020\u6210\u4F24\u5BB3\u65F6\uFF0C\u81EA\u8EAB\u53EF\u4EE5\u9009\u62E9\u6D88\u80171\u5C42\u3010\u98CE\u66B4\u3011\uFF0C\u4EE4\u8BE5\u4F24\u5BB3\u5F52\u96F6\u5E76\u9009\u62E9\u81EA\u8EAB\u653B\u51FB\u8303\u56F4\u5185\u7684\u4E00\u4E2A\u89D2\u8272\uFF0C\u5BF9\u5176\u9020\u62101\u70B9\u771F\u5B9E\u4F24\u5BB3\u3002\r"
+  skillIcon: {fileID: 0}
+  initialStacks: 2
+  gainStackOnKill: 1
+  counterDamage: 1

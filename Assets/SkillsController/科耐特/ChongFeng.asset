@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c6122a458788eb4c85fe7a24833e6fa, type: 3}
+  m_Name: ChongFeng
+  m_EditorClassIdentifier: 
+  skillName: "\u51B2\u950B"
+  description: "\u79D1\u8010\u7279\u4E0A\u573A\u4F1A\u4E0E\u6218\u9A6C\u5E76\u80A9\u4F5C\u6218\uFF1B\u81EA\u8EAB\u83B7\u5F97\u884C\u52A8\u6743\u65F6\uFF0C\u53EF\u4EE5\u83B7\u5F97\u3010\u51B2\u950B\u3011\u72B6\u6001\uFF1A\u7269\u7406\u653B\u51FB\u589E\u52A01\u70B9\uFF0C\u5F53\u81EA\u8EAB\u6210\u4E3A\u5176\u4ED6\u89D2\u8272\u653B\u51FB\u7684\u76EE\u6807\u65F6\uFF0C\u81EA\u8EAB\u989D\u5916\u548C\u653B\u51FB\u5BF9\u8C61\u8FDB\u884C\u4E00\u8F6E\u731C\u62F3\uFF08\u4E0D\u8BA1\u5E73\u5C40\uFF09\uFF1A\u82E5\u81EA\u8EAB\u8D62\uFF0C\u5219\u514D\u75AB\u8BE5\u6B21\u653B\u51FB\uFF1B\u82E5\u81EA\u8EAB\u8F93\uFF0C\u5219\u53D7\u5230\u8BE5\u653B\u51FB\u7684\u4F24\u5BB3\uFF1B\u5F53\u79D1\u8010\u7279\u53D7\u5230\u975E\u771F\u5B9E\u4F24\u5BB3\u65F6\uFF0C\u7ED3\u675F\u3010\u51B2\u950B\u3011\u72B6\u6001\u3002\r\n"
+  skillIcon: {fileID: 0}
+  specialActionButtonImageName: "\u51B2\u950B"
+  attackBonus: 1

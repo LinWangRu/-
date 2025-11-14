@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 635bdb2e774f0e94681d146261b37e9c, type: 3}
+  m_Name: JueDou
+  m_EditorClassIdentifier: 
+  skillName: "\u51B3\u6597"
+  description: "\u6BCF\u8F6E\u6E38\u620F\u5F00\u59CB\u65F6\uFF0C\u81EA\u8EAB\u53EF\u4EE5\u9009\u62E9\u653B\u51FB\u8303\u56F4\u5185\u7684\u4E00\u4E2A\u89D2\u8272\uFF0C\u5BF9\u5176\u53D1\u52A8\u3010\u51B3\u6597\u3011\uFF1A\u5931\u53BBx\u70B9\u4F53\u529B\uFF0C\u4E0E\u6307\u5B9A\u7684\u89D2\u8272\u989D\u5916\u8FDB\u884C\u4E00\u6B21\u731C\u62F3\uFF0C\u82E5\u81EA\u8EAB\u6CA1\u8F93\uFF0C\u5219\u5BF9\u5176\u8FDB\u884C\u4E00\u6B21\u653B\u51FB\uFF08x\u4E3A\u8BE5\u6280\u80FD\u8FDE\u7EED\u8F6E\u6B21\u7684\u7D2F\u79EF\u4F7F\u7528\u6B21\u6570\uFF09\u3002\r"
+  skillIcon: {fileID: 0}
+  specialActionButtonImageName: 

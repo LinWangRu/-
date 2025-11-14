@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa3851b583c326e4582c99cdbd136c3d, type: 3}
+  m_Name: KangKai
+  m_EditorClassIdentifier: 
+  skillName: "\u6177\u6168"
+  description: "\u81EA\u8EAB\u8FDB\u884C\u56DE\u8840\u64CD\u4F5C\u65F6\uFF0C\u53EF\u4EE5\u6539\u4E3A\u4F7F\u81EA\u8EAB\u548C\u961F\u53CB\u5404\u56DE\u590D1\u70B9\u4F53\u529B\u3002\r"
+  skillIcon: {fileID: 0}
+  specialActionButtonImageName: 
+  selfHealAmount: 1
+  teamHealAmount: 1

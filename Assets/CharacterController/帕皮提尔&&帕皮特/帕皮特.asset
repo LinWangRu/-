@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfc91ec6d3e4fd546acbe52194c27302, type: 3}
+  m_Name: "\u5E15\u76AE\u7279"
+  m_EditorClassIdentifier: 
+  characterName: "\u5E15\u76AE\u7279"
+  characterIcon: {fileID: 0}
+  characterImage: "\u5E15\u76AE\u7279"
+  physicalAttack: 0
+  magicalAttack: 0
+  initialHealth: 4
+  maxHealth: 0
+  physicalDefense: 0
+  magicalDefense: 0
+  attackRange: 1
+  actionHealAmount: 3
+  availableActions: 0000000001000000
+  characterSkills: []
